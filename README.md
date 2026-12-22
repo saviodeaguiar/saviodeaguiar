@@ -1,16 +1,23 @@
-## Hi there 👋
+# Sávio de Aguiar Coutinho
 
-<!--
-**saviodeaguiar/saviodeaguiar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Professor de Física | Desenvolvedor Front-End em formação | Sobral/CE
 
-Here are some ideas to get you started:
+Formado em Licenciatura em Física pela UVA, com especialização em Ciências da Natureza pela UFPI (360h). Administrador do Rapou, site de promoções e descontos. Em transição para desenvolvimento web, estudando HTML, CSS e JavaScript, design responsivo e landing pages, com Git e GitHub.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Busco primeira oportunidade júnior home office em programação e trabalhos freelancer com sites, landing pages e textos. Atendo online todo o Brasil.
+
+## Tecnologias em estudo
+HTML • CSS • JavaScript • Design responsivo • Landing pages • WordPress • Git • GitHub
+
+## Projetos
+- projeto-android — Projeto Android do curso de HTML e CSS
+- projeto-cordel — Projeto Cordel
+- projeto-social — Projeto de redes sociais
+- html-css — Estudos de HTML5 e CSS3
+- javascript — Estudos de JavaScript
+
+## Contato
+- LinkedIn: linkedin.com/in/saviodeaguiar
+- Instagram: @saviodeaguiar
+- E-mail: saviodeaguiarcoutinho8@gmail.com
+- Sobral/CE, Brasil
