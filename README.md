@@ -18,9 +18,9 @@ Também administro o [Rapou](https://www.rapou.com.br/), um site de promoções 
 
 | Área | Ferramentas e conhecimentos em desenvolvimento |
 | :--- | :--- |
-| Front-end | HTML5, CSS3, Bootstrap, JavaScript |
-| Web | Design responsivo, landing pages, WordPress |
-| Ferramentas | Git, GitHub, Node.js |
+| Front-end | HTML5, CSS3, Bootstrap, JavaScript, TypeScript e React (em estudo) |
+| Web | Design responsivo, landing pages |
+| Back-end e ferramentas | Node.js e PostgreSQL (em estudo), Git, GitHub |
 
 ## Portfólio de estudos
 
@@ -34,7 +34,7 @@ Também administro o [Rapou](https://www.rapou.com.br/), um site de promoções 
 
 ## Código aberto
 
-Estou explorando a colaboração em software livre, incluindo propostas de melhorias assistidas por IA. Meu objetivo é desenvolver experiência prática com documentação, testes e manutenção de código.
+Estou começando a colaborar com software livre, com foco em documentação, tradução e melhorias em projetos de outros desenvolvedores. Meu objetivo é desenvolver experiência prática com revisão, testes e manutenção de código.
 
 ## Contato
 
